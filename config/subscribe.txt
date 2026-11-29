@@ -3,8 +3,23 @@
 # This is a list of subscription sources, with one subscription address per line
 # Supports setting UA: https://xxx.com/subscribe.m3u UA="xxx"
 
-# 上游项目公开发布的结果，作为候选源，本工作流会重新测速与过滤
+# ===== 以下为每日自动更新的公开源列表，本工作流会重新测速与过滤后再输出 =====
+
+# 1) 上游项目公开发布的结果（每日更新，主打稳定与精简）
 https://guovin.github.io/iptv-api/result.m3u
+
+# 2) fanmingming/live 央视+卫视+地方高清列表（约 2.9 万 star，每天更新）
+https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/index.m3u
+https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/itv.m3u
+
+# 3) vbskycn/iptv 综合电视直播（约 1.1 万 star，每天更新）
+https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u
+
+# 4) suxuang/myIPTV 大合集（含 4K 频道，定期更新）
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+
+# 5) iptv-org 全球公开源中的中国区列表（社区维护，每日更新）
+https://raw.githubusercontent.com/iptv-org/iptv/master/streams/cn.m3u
 
 [WHITELIST]
 # 以下是订阅源的白名单，白名单内的订阅源获取的接口将不会参与测速，始终保留至结果最前。
