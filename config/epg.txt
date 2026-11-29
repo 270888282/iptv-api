@@ -1,3 +1,4 @@
-# 这是EPG订阅列表，用于生成M3U结果频道菜单信息
-# This is the EPG subscription list used to generate M3U result channel menu information
-http://e.erw.cc/e.xml.gz
+# 这是EPG（节目单）订阅列表，用于生成M3U结果中的频道节目信息
+# This is the EPG (programme guide) subscription list used to generate channel programme info in M3U results
+# 原 http://e.erw.cc/e.xml.gz 已失效（实测返回 567），改用以下可用源
+https://epg.pw/xmltv/epg_CN.xml
