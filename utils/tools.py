@@ -480,8 +480,8 @@ def convert_to_m3u(path=None, first_channel_name=None, data=None, content=None):
                             )
                         except:
                             continue
-                        use_name = first_channel_name if current_group in (t("content.update_time"),
-                                                                           t("content.update_running")) else original_channel_name
+                        # fork patch: 更新时间/更新中 分组保留日期作为名称，不再改写成首个频道名
+                        use_name = original_channel_name
                         processed_channel_name = use_name
                         if from_fanmingming:
                             processed_channel_name = re.sub(
